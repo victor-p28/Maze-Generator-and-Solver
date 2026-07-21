@@ -3,8 +3,6 @@
 
 #include "header.h"
 
-// Global robot instance
-Robot r;
 Pathfinder pathfinder;
 
 // Renders the grid to the terminal.
